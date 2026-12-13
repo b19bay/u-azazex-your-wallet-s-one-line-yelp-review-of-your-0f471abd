@@ -8,9 +8,9 @@ Writes the entry line to entry.txt in the output directory
 import os
 
 LINE = (
-    "★★☆☆☆ Cash moved out in March; its slot holds 9 loyalty cards "
-    "and a $420 robot-vacuum receipt. 'Filters renew Tuesday, $14,' "
-    "says its app. Renew them and the receipt stays on top, facing you."
+    "★★☆☆☆ Cash moved out in March; my slot holds 9 loyalty cards, "
+    "a $420 robot-vacuum receipt. 'Filters renew Tuesday, $14,' says "
+    "the app. Renew them and I spit your card back at every till."
 )
 
 

@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/b19bay/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/b19bay/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-The wallet reviews its owner through what now lives in the cash slot: loyalty cards, a robot-vacuum receipt, and the filter subscription that keeps servicing the impulse buy. Its condition for the next renewal is simple and a little pointed.
+The wallet reviews its owner through what now lives in the cash slot: loyalty cards, a robot-vacuum receipt, and the filter subscription that keeps servicing the impulse buy. The condition for the next renewal is simple and a little pointed.
 
-> ★★☆☆☆ Cash moved out in March; its slot holds 9 loyalty cards and a $420 robot-vacuum receipt. 'Filters renew Tuesday, $14,' says its app. Renew them and the receipt stays on top, facing you.
+> ★★☆☆☆ Cash moved out in March; my slot holds 9 loyalty cards, a $420 robot-vacuum receipt. 'Filters renew Tuesday, $14,' says the app. Renew them and I spit your card back at every till.
 
 ## Run it
 
